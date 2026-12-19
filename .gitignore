@@ -16,3 +16,4 @@ Report_*.ipynb
 result/
 input/
 .DS_Store
+demo/
