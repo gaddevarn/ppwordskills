@@ -1,0 +1,10 @@
+numpy
+pandas
+scipy
+scikit-learn>=1.2
+joblib
+matplotlib
+seaborn>=0.12
+streamlit>=1.28
+notebook
+ipykernel
